@@ -1,0 +1,15 @@
+ModificationType: Addon
+Name: ATP ControlBarPro Addon
+Version: V1
+SimpleDownloadLink: https://www.dropbox.com/scl/fi/w7dwle58c94m2k742s0bq/AntiThesisPatch-ControlBarPro-ROTR.zip?rlkey=y1qf31pxbxoxy0efcktn59gqy&st=61a4o4gx&dl=1
+UIImageSourceLink: ''
+DiscordLink: ''
+ModDBLink: ''
+NewsLink: https://www.moddb.com/mods/rise-of-the-reds-anti-thesis-patch
+DependenceName: Anti Thesis Patch
+S3HostLink: gen.insave.ovh:9000
+S3BucketName: atp
+S3FolderName: cbp-addon-atp
+S3HostPublicKey: ''
+S3HostSecretKey: ''
+NetworkInfo: ''
